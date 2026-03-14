@@ -1,43 +1,43 @@
-# SliceSoft - Desarrollo Modular y Ágil
+# SliceSoft - Modular and Agile Development
 
-Bienvenido al repositorio `.github` de **SliceSoft**, donde centralizamos la documentación, plantillas y procesos para la organización. Aquí encontrarás información sobre nuestra visión, contribuciones, código de conducta y otros recursos clave.
+Welcome to the `.github` repository for **SliceSoft**, where we centralize organization-wide documentation, templates, and processes. Here you will find information about our vision, contribution model, code of conduct, and other key resources.
 
 ---
 
-## 🚀 ¿Qué es SliceSoft?
+## What Is SliceSoft?
 
-En **SliceSoft**, creamos soluciones de software diseñadas para la escalabilidad, la automatización y la modularidad. Nuestra filosofía se basa en construir sistemas flexibles y reutilizables, optimizando cada fase del desarrollo para ofrecer **productos de alto rendimiento y adaptabilidad**.
+At **SliceSoft**, we build software solutions designed for scalability, automation, and modularity. Our philosophy is based on creating flexible, reusable systems and optimizing every stage of development to deliver **high-performance, adaptable products**.
 
-Creemos en un enfoque **componible**, donde cada pieza de software es un bloque reutilizable que se integra sin fricciones en cualquier ecosistema tecnológico. Esto nos permite desarrollar soluciones robustas y personalizadas para nuestros clientes, acelerando la innovación y reduciendo costos operativos.
+We believe in a **composable** approach, where each software component is a reusable building block that integrates cleanly into any technology ecosystem. This allows us to deliver robust, tailored solutions for our clients while accelerating innovation and reducing operational costs.
 
-## 🚀 Nuestra Propuesta de Valor
+## Our Value Proposition
 
-✔ **Desarrollo Modular:** Creación de componentes reutilizables para mayor eficiencia y escalabilidad.  
-✔ **Automatización Inteligente:** Aplicación de CI/CD, IaC y DevOps para despliegues sin fricción.  
-✔ **Tecnología de Vanguardia:** Uso de microservicios, microfrontends y arquitecturas cloud-native.  
-✔ **Optimización Continua:** Mejores prácticas en código, rendimiento y seguridad.  
+✔ **Modular Development:** Reusable components for better efficiency and scalability.  
+✔ **Intelligent Automation:** CI/CD, IaC, and DevOps practices for frictionless delivery.  
+✔ **Modern Technology:** Microservices, micro-frontends, and cloud-native architectures.  
+✔ **Continuous Optimization:** Best practices in code quality, performance, and security.  
 
-📢 **Construimos, ensamblamos, innovamos.**
+📢 **We build, assemble, innovate.**
 
 - **Backend:** Golang (Fiber), NestJS (Node.js), FastAPI (Python).
 - **Frontend:** Angular, React, Stencil.
-- **Infraestructura:** Docker, Kubernetes, Terraform, CloudFront (AWS).
-- **Automatización y DevOps:** CI/CD, GitHub Actions, IaC.
+- **Infrastructure:** Docker, Kubernetes, Terraform, CloudFront (AWS).
+- **Automation and DevOps:** CI/CD, GitHub Actions, IaC.
 
-Nuestro objetivo es ofrecer soluciones altamente escalables y personalizables, optimizando la experiencia de desarrollo para nuestros clientes y partners.
+Our goal is to deliver highly scalable and customizable solutions while improving the development experience for our clients and partners.
 
-## ⚖️ Código de Conducta
+## Code of Conduct
 
-Fomentamos un ambiente inclusivo y respetuoso para todos. Consulta nuestro [Código de Conducta](CODE_OF_CONDUCT.md) para más detalles.
+We foster an inclusive and respectful environment for everyone. See our [Code of Conduct](CODE_OF_CONDUCT.md) for details.
 
 ---
 
-## 🌐 Contacto y Comunidad
+## Contact and Community
 
 🔗 **Website:** [slicesoft.dev](https://slicesoft.dev)  
 🐙 **GitHub:** [github.com/slice-soft](https://github.com/slice-soft)  
-✉️ **Correo:** contact@slicesoft.dev
+✉️ **Email:** slicesoft@juancadev.com
 
 ---
 
-📢 **Construimos, ensamblamos, innovamos.** ¡Únete a nosotros para desarrollar el futuro del software modular! 🚀
+📢 **We build, assemble, innovate.** Join us in shaping the future of modular software.

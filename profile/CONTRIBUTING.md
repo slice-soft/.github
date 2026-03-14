@@ -1,19 +1,19 @@
-# 🛠 Guía de Contribución
+# Contribution Guide
 
-¡Gracias por tu interés en contribuir a **SliceSoft**! Sigue estas pautas para hacer que el proceso sea fluido:
+Thank you for your interest in contributing to **SliceSoft**. Follow these guidelines to keep the process smooth and predictable.
 
-## 🚀 Cómo Contribuir
-1. **Fork** este repositorio.
-2. Crea una nueva rama (`feature/nueva-funcionalidad`).
-3. Realiza tus cambios y asegúrate de seguir nuestras [guías de estilo](STYLE_GUIDE.md).
-4. Envía un **Pull Request (PR)** describiendo tus cambios.
+## How to Contribute
+1. **Fork** this repository.
+2. Create a new branch (`feature/new-capability`).
+3. Make your changes and ensure they follow our [style guide](STYLE_GUIDE.md).
+4. Open a **Pull Request (PR)** describing your changes.
 
-## 📌 Reglas para Pull Requests
-- Describe claramente el propósito del PR.
-- Incluye pruebas o ejemplos cuando sea posible.
-- Mantén el código modular y reutilizable.
+## Pull Request Rules
+- Clearly describe the purpose of the PR.
+- Include tests or examples when possible.
+- Keep the code modular and reusable.
 
-## 🐞 Reporte de Bugs
-Si encuentras un bug, crea un **Issue** siguiendo el formato en `.github/ISSUE_TEMPLATE/bug_report.md`.
+## Bug Reports
+If you find a bug, open an **Issue** using the template in `.github/ISSUE_TEMPLATE/bug_report.md`.
 
-📢 **¡Gracias por contribuir a SliceSoft!**
+Thanks for contributing to SliceSoft.
