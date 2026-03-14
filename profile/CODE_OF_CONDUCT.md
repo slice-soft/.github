@@ -1,15 +1,15 @@
-# 📜 Código de Conducta
+# Code of Conduct
 
-## 1. Propósito
-En **SliceSoft**, buscamos crear un entorno inclusivo, seguro y acogedor para todos. Nuestro Código de Conducta establece las expectativas para la participación en nuestra comunidad.
+## 1. Purpose
+At **SliceSoft**, we aim to create an inclusive, safe, and welcoming environment for everyone. This Code of Conduct defines the expectations for participation in our community.
 
-## 2. Normas de Comportamiento
-- 📢 Sé respetuoso y considerado con los demás.
-- 🤝 Fomenta la colaboración y el apoyo mutuo.
-- ❌ No toleramos el acoso, el discurso de odio ni el comportamiento disruptivo.
-- 🛠 Aporta con una mentalidad constructiva y busca el diálogo.
+## 2. Behavioral Standards
+- Be respectful and considerate toward others.
+- Encourage collaboration and mutual support.
+- We do not tolerate harassment, hate speech, or disruptive behavior.
+- Contribute with a constructive mindset and seek dialogue.
 
-## 3. Reporte de Incidentes
-Si observas una infracción, contáctanos en **contact@slicesoft.dev**.
+## 3. Reporting Incidents
+If you observe a violation, contact us at **contact@slicesoft.dev**.
 
-🔗 **¡Gracias por contribuir a un ambiente positivo en SliceSoft!**
+Thank you for helping maintain a positive environment at SliceSoft.
