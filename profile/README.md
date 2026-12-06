@@ -36,7 +36,7 @@ We foster an inclusive and respectful environment for everyone. See our [Code of
 
 🔗 **Website:** [slicesoft.dev](https://slicesoft.dev)  
 🐙 **GitHub:** [github.com/slice-soft](https://github.com/slice-soft)  
-✉️ **Email:** slicesoft@juancadev.com
+✉️ **Email:** hola@slicesoft.dev
 
 ---
 
